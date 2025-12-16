@@ -1,0 +1,175 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+
+.navbar {
+  background: linear-gradient(90deg, #0f3d91, #1e6fff);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.3rem;
+}
+
+
+.hero-section {
+  height: 65vh;
+  background-image: url("images/hero-travel.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.hero-overlay h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.hero-overlay p {
+  font-size: 1.2rem;
+  max-width: 600px;
+}
+
+
+.auth-page {
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url("images/hero-travel.jpg") no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.features-section {
+  background: white;
+  margin-top: -40px;
+  padding-top: 40px;
+  border-radius: 30px 30px 0 0;
+  box-shadow: 0 -15px 30px rgba(0,0,0,0.15);
+}
+
+.feature-card {
+  background: white;
+  padding: 35px;
+  border-radius: 18px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 25px 45px rgba(0,0,0,0.2);
+}
+
+
+.section-hero {
+  background: linear-gradient(120deg, #1f3c88, #ff7a18);
+  color: white;
+  padding: 50px 30px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+.section-hero h1 {
+  font-weight: 800;
+}
+
+
+.destination-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.destination-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 25px 45px rgba(0,0,0,0.25);
+}
+
+.destination-card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.destination-card .card-body {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.destination-card .btn {
+  margin-top: auto;
+  font-weight: 600;
+}
+
+
+#map {
+  border-radius: 16px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.18);
+}
+
+
+form select,
+form input {
+  border-radius: 12px;
+}
+
+.btn-primary {
+  background: linear-gradient(45deg, #1e6fff, #4facfe);
+  border: none;
+}
+
+.btn-warning {
+  background: linear-gradient(45deg, #ff7a18, #ffb347);
+  border: none;
+  font-weight: 600;
+}
+
+
+footer {
+  background: linear-gradient(90deg, #0f3d91, #1e6fff);
+  color: white;
+  text-align: center;
+  padding: 18px;
+  margin-top: 60px;
+}
+
+
+@media (max-width: 768px) {
+  .hero-overlay h1 {
+    font-size: 2.2rem;
+  }
+  .destination-card img {
+    height: 180px;
+  }
+  #map {
+    height: 260px !important;
+  }
+}
